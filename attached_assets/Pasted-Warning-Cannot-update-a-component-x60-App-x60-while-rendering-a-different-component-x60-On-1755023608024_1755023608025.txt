@@ -1,0 +1,23 @@
+Warning: Cannot update a component (&#x60;App&#x60;) while rendering a different component (&#x60;OneRupeeDeals&#x60;). To locate the bad setState() call inside &#x60;OneRupeeDeals&#x60;, follow the stack trace as described in https://reactjs.org/link/setstate-in-render
+    at OneRupeeDeals (https://869c8270-7780-46d9-9b58-544522b5bbdd-00-2u3batjppf4qv.riker.replit.dev/src/components/Deals/OneRupeeDeals.tsx:23:29)
+    at main
+    at Route (https://869c8270-7780-46d9-9b58-544522b5bbdd-00-2u3batjppf4qv.riker.replit.dev/@fs/home/runner/workspace/node_modules/.vite/deps/wouter.js?v=e27bada7:280:16)
+    at Switch (https://869c8270-7780-46d9-9b58-544522b5bbdd-00-2u3batjppf4qv.riker.replit.dev/@fs/home/runner/workspace/node_modules/.vite/deps/wouter.js?v=e27bada7:336:17)
+    at div
+    at Router (https://869c8270-7780-46d9-9b58-544522b5bbdd-00-2u3batjppf4qv.riker.replit.dev/@fs/home/runner/workspace/node_modules/.vite/deps/wouter.js?v=e27bada7:235:17)
+    at Provider (https://869c8270-7780-46d9-9b58-544522b5bbdd-00-2u3batjppf4qv.riker.replit.dev/@fs/home/runner/workspace/node_modules/.vite/deps/react-redux.js?v=e27bada7:923:11)
+    at App (https://869c8270-7780-46d9-9b58-544522b5bbdd-00-2u3batjppf4qv.riker.replit.dev/src/App.tsx?v=I2nlWdNo_Pqlx2S971UZs:43:41)
+    at QueryClientProvider (https://869c8270-7780-46d9-9b58-544522b5bbdd-00-2u3batjppf4qv.riker.replit.dev/@fs/home/runner/workspace/node_modules/.vite/deps/@tanstack_react-query.js?v=e27bada7:2934:3)
+at OneRupeeDeals (https://869c8270-7780-46d9-9b58-544522b5bbdd-00-2u3batjppf4qv.riker.replit.dev/src/components/Deals/OneRupeeDeals.tsx:23:29)
+at main
+at Route (https://869c8270-7780-46d9-9b58-544522b5bbdd-00-2u3batjppf4qv.riker.replit.dev/@fs/home/runner/workspace/node_modules/.vite/deps/wouter.js?v=e27bada7:280:16)
+at Switch (https://869c8270-7780-46d9-9b58-544522b5bbdd-00-2u3batjppf4qv.riker.replit.dev/@fs/home/runner/workspace/node_modules/.vite/deps/wouter.js?v=e27bada7:336:17)
+at div
+at Router (https://869c8270-7780-46d9-9b58-544522b5bbdd-00-2u3batjppf4qv.riker.replit.dev/@fs/home/runner/workspace/node_modules/.vite/deps/wouter.js?v=e27bada7:235:17)
+at Provider (https://869c8270-7780-46d9-9b58-544522b5bbdd-00-2u3batjppf4qv.riker.replit.dev/@fs/home/runner/workspace/node_modules/.vite/deps/react-redux.js?v=e27bada7:923:11)
+at App (https://869c8270-7780-46d9-9b58-544522b5bbdd-00-2u3batjppf4qv.riker.replit.dev/src/App.tsx?v=I2nlWdNo_Pqlx2S971UZs:43:41)
+at QueryClientProvider (https://869c8270-7780-46d9-9b58-544522b5bbdd-00-2u3batjppf4qv.riker.replit.dev/@fs/home/runner/workspace/node_modules/.vite/deps/@tanstack_react-query.js?v=e27bada7:2934:3)
+at t.value (https://869c8270-7780-46d9-9b58-544522b5bbdd-00-2u3batjppf4qv.riker.replit.dev/__replco/static/devtools/eruda/3.2.3/eruda.js:2:17465)
+at new t (https://869c8270-7780-46d9-9b58-544522b5bbdd-00-2u3batjppf4qv.riker.replit.dev/__replco/static/devtools/eruda/3.2.3/eruda.js:2:12630)
+at t.value (https://869c8270-7780-46d9-9b58-544522b5bbdd-00-2u3batjppf4qv.riker.replit.dev/__replco/static/devtools/eruda/3.2.3/eruda.js:2:32766)
+at https://869c8270-7780-46d9-9b58-544522b5bbdd-00-2u3batjppf4qv.riker.replit.dev/__replco/static/devtools/eruda/3.2.3/eruda.js:2:34400
